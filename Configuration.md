@@ -1,6 +1,7 @@
+# Enviroment - URL
 01. To make it easier, add the code below in environment.ts
 ```
-Enviroment - url: "http://localhost:3000"
+url: "http://localhost:3000"
 ```
 
 ```typescript
@@ -10,7 +11,8 @@ export const environment = {
 };
 ```
 
-02. Add HttpClient in app.module.ts
+# HttpClient
+02. Add the code below in app.module.ts
 ```
 provideHttpClient(withInterceptorsFromDi())
 ```
