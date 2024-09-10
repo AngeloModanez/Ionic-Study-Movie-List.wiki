@@ -1,18 +1,5 @@
-# Enviroment - URL
-01. To make it easier, add the code below in environment.ts
-```
-url: "http://localhost:3000"
-```
-
-```typescript
-export const environment = {
-  production: false,
-  url: "http://localhost:3000"
-};
-```
-
 # HttpClient
-02. Add the code below in app.module.ts
+01. Add the code below in app.module.ts
 ```
 provideHttpClient(withInterceptorsFromDi())
 ```
@@ -25,4 +12,17 @@ provideHttpClient(withInterceptorsFromDi())
   provideHttpClient(withInterceptorsFromDi())],
   bootstrap: [AppComponent],
 })
+```
+
+# Enviroment - URL
+01. To make it easier, add the code below in environment.ts
+```
+url: "http://localhost:3000"
+```
+
+```typescript
+export const environment = {
+  production: false,
+  url: "http://localhost:3000"
+};
 ```
